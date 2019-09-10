@@ -2,13 +2,14 @@
 
 * Melhorar ReadMe
 * Criar Guia de Contribuição
+* CRiar Folha de Estilo
 * Iniciar tarefas definidas no repositório inicial do EJ
 
 ### Duração
 
 **Duração:** 1 semana
 
-**Início:** 05/09/2019
+**Início:** 10/09/2019
 
 **Fim:** 19/09/2019
 
@@ -18,11 +19,11 @@ A sprint teve início no dia 05/09 no qual o grupo começou levantando ambiente 
 
 ### Pontuação
 
-**Pontos Planejados:**
+**Pontos Planejados:** 25 Pontos
 
-**Pontos Adicionados:**
+**Pontos Adicionados:** 5 Pontos
 
-**Pontos Totais:**
+**Pontos Totais:** 30 Pontos
 
 ### Histórias da Sprint
 
@@ -38,4 +39,6 @@ A sprint teve início no dia 05/09 no qual o grupo começou levantando ambiente 
 [#5 - Criar guia de contribuição](https://github.com/gces-empjuntos/ej-server/issues/5)
 
 [#6 - Aplicar melhorias no ReadME](https://github.com/gces-empjuntos/ej-server/issues/6)
+
+**Observações de Planejamento:** Foi adicionado à sprint uma issue referente a implementação do (CodeClimate ou Sonar). Tarefa pontuada com 5 pontos.
 
