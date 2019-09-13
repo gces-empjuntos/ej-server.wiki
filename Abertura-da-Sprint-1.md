@@ -39,6 +39,8 @@ A sprint teve início no dia 05/09 no qual o grupo começou levantando ambiente 
 [#5 - Criar guia de contribuição](https://github.com/gces-empjuntos/ej-server/issues/5)
 
 [#6 - Aplicar melhorias no ReadME](https://github.com/gces-empjuntos/ej-server/issues/6)
+[#7 - Implementar o fade do form de comentários conforme implementado na release Ada Lovelace](https://github.com/gces-empjuntos/ej-server/issues/7)
 
-**Observações de Planejamento:** Foi adicionado à sprint uma issue referente a implementação do (CodeClimate ou Sonar). Tarefa pontuada com 5 pontos.
-
+**Observações de Planejamento:**
+- Foi adicionado à sprint uma issue referente a implementação do (CodeClimate ou Sonar). Tarefa pontuada com 5 pontos.
+- Foi adicionado uma issue (#7) de frontend para sobrepor a trabalho da issue #3, devido a necessidade de revisão da especificação de suas tarefas.
