@@ -1,1 +1,37 @@
-.
+### Objetivos:
+
+* Refatorar Bug identificado na implementação anterior
+* Gerar Documentação Automatizada do código
+* Iniciar tarefas definidas no repositório inicial do EJ
+
+### Duração
+
+**Duração:** 1 semana
+
+**Início:** 03/10/2019
+
+**Fim:** 15/10/2019
+
+### Observações
+
+O grupo começou a implementação da sprint no dia 09/10/2019
+
+### Pontuação
+
+**Pontos Planejados:**  Pontos
+
+**Pontos Adicionados:**  Pontos
+
+**Pontos Totais:**  Pontos
+
+### Histórias da Sprint
+
+#### Frontend
+
+[#14 - Refatorar posição do Card de Comentário](https://github.com/gces-empjuntos/ej-server/issues/14)
+
+[#16 - Espaçamento errado na porcentagem do thumb e interna da conversa](https://github.com/gces-empjuntos/ej-server/issues/16)
+
+#### Backend
+
+**Observações de Planejamento:**
