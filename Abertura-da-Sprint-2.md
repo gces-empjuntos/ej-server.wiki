@@ -28,7 +28,7 @@ O grupo começou a implementação da sprint no dia 09/10/2019
 
 #### Frontend
 
-[#14 - Refatorar posição do Card de Comentário](https://github.com/gces-empjuntos/ej-server/issues/14)
+[#14 - Refatorar botão de gerar card de comentário](https://github.com/gces-empjuntos/ej-server/issues/14)
 
 [#15 - Gerar documentação do código de forma automatizada](https://github.com/gces-empjuntos/ej-server/issues/15)
 
