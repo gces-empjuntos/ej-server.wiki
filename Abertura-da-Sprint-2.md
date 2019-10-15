@@ -38,3 +38,4 @@ O grupo começou a implementação da sprint no dia 09/10/2019
 #### Backend
 
 **Observações de Planejamento:**
+Com relação a issue 16, foi identificado que o problema existe apenas na master. com issue foi realocada outra atividade.
