@@ -36,6 +36,9 @@ O grupo começou a implementação da sprint no dia 09/10/2019
 
 
 #### Backend
+[#2 - Permitir customizar a página inicial do EJ](https://github.com/gces-empjuntos/ej-server/issues/2)
+
+[#4 - Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
 
 **Observações de Planejamento:**
 Com relação a issue 16, foi identificado que o problema existe apenas na master. com issue foi realocada outra atividade.
