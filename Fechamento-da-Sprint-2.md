@@ -21,8 +21,4 @@ Não foram gerados débitos técnicos de sprint anterior pelo fato de que essa �
 
 **Débitos Técnicos Gerados**
 
-[#4 - Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
-
-[#2 - Permitir customizar a página inicial do EJ](https://github.com/gces-empjuntos/ej-server/issues/2)
-
 [#14 - Refatorar card de comentário com FadeinForm](https://github.com/gces-empjuntos/ej-server/issues/14)
