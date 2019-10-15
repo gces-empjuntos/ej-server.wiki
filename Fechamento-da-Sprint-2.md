@@ -9,15 +9,15 @@
 
 **Débitos Técnicos Adicionados:**
 
- 0 Pontos
+0 Pontos
 
 **Pontos Concluídos:**
 
-15 Pontos Concluídos
+0 Pontos Concluídos
 
 **Débitos Técnicos de Sprints Anteriores:**
 
-Não foram gerados débitos técnicos de sprint anterior pelo fato de que essa é a primeira sprint a ser executada no projeto.
+Os débitos do backend da sprint passada foram feitos.
 
 **Débitos Técnicos Gerados**
 
