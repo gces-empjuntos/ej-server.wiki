@@ -5,7 +5,7 @@
 
 **Pontuação Total:**
 
-30 Pontos Planejados
+0 Pontos Planejados
 
 **Débitos Técnicos Adicionados:**
 
