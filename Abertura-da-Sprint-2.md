@@ -18,11 +18,11 @@ O grupo começou a implementação da sprint no dia 09/10/2019
 
 ### Pontuação
 
-**Pontos Planejados:**  Pontos
+**Pontos Planejados:**  19 Pontos
 
-**Pontos Adicionados:**  Pontos
+**Pontos Adicionados:**  0 Pontos
 
-**Pontos Totais:**  Pontos
+**Pontos Totais:**  19 Pontos
 
 ### Histórias da Sprint
 
