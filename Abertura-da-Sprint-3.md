@@ -45,4 +45,5 @@ O grupo começou a implementação da sprint no dia 22/10/2019
 
 
 **Observações de Planejamento:**
+
 Issue #23 foi resolvida na devel, só falta ser merjada na master. Devido a isso, foi criado uma nova issue #32.
