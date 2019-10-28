@@ -36,9 +36,13 @@ O grupo começou a implementação da sprint no dia 22/10/2019
 
 [#27 - Simbolos estranhos no final dos títulos no conteúdo da documentação](https://github.com/gces-empjuntos/ej-server/issues/27)
 
+[#32 - Criar código de conduta](https://github.com/gces-empjuntos/ej-server/issues/32)
+
+
+
 
 #### Backend
 
 
 **Observações de Planejamento:**
-
+Issue #23 foi resolvida na devel, só falta ser merjada na master. Devido a isso, foi criado uma nova issue #32.
