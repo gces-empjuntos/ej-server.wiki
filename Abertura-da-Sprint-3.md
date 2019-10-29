@@ -40,8 +40,12 @@ O grupo começou a implementação da sprint no dia 22/10/2019
 
 
 
-
 #### Backend
+[#22 - Usuário criador da conversa ou superadmin django não consegue acessar os reports ](https://github.com/gces-empjuntos/ej-server/issues/22)
+
+[#24 - Troca de senha não redireciona pra account](https://github.com/gces-empjuntos/ej-server/issues/24)
+
+[#21 - Ativar geolocalização para a informação de Cidade/UF no perfil](https://github.com/gces-empjuntos/ej-server/issues/21)
 
 
 **Observações de Planejamento:**
