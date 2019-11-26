@@ -8,11 +8,11 @@
 
 **Início:** 05/10/2019
 
-**Fim:** 19/10/2019
+**Fim:** 26/11/2019
 
 ### Observações
 
-A sprint teve início no dia 05/10 no qual o cada integrante escolheu um tópico para aplicar as técnicas de clean code nos arquivos relacionados. A Sprint finalizou no dia 19/10. Cada integrante ficou responsável por selecionar os arquivos no qual fará a refatoração e criar as issues necessárias.
+A sprint teve início no dia 05/10 no qual o cada integrante escolheu um tópico para aplicar as técnicas de clean code e de SOLID nos arquivos relacionados. A Sprint finalizou no dia 26/11. Cada integrante ficou responsável por selecionar os arquivos no qual fará a refatoração e criar as issues necessárias.
 
 ### Histórias da Sprint
 
