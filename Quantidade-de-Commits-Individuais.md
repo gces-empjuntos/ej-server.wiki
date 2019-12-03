@@ -1,6 +1,6 @@
 ## Kamilla Costa Souza
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 8
 
 **Quantidade de issues individuais :** 3
 
