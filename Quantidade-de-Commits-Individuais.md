@@ -112,10 +112,12 @@
 - [Caixa de novo comentário não preserva paleta](https://github.com/gces-empjuntos/ej-server/issues/25)
 - [Aplicar técnicas de Clean Code](https://github.com/gces-empjuntos/ej-server/issues/50)
 ----------------------------------------------------------------------------------------------------------
-## Mateus
+## Matheus Filipe
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais : 5**
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais : 2**
 
 ### Lista de Issues individuais:
+- [Aplicar técnicas de Clean Code no Arquivo ej_gamification/rules.py](https://github.com/gces-empjuntos/ej-server/issues/44)
+- [Aplicar técnicas de Clean Code no arquivo object_roles.py](https://github.com/gces-empjuntos/ej-server/issues/39)
