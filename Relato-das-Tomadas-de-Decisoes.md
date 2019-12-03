@@ -9,6 +9,7 @@
 ### Relato de Tomadas de Decisões Sprint 2
 
 - Com relação a issue #16, foi identificado que o bug existe apenas na branch master. Logo, foi realocada outra atividade.
+- Existia uma dificuldade com a compreensão do backend foi pedido uma reunião com os mantenedores do projeto para nivelar a equipe.
 
 -------------------------------------------------------------------------------------------------------
 
