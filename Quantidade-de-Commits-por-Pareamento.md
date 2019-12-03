@@ -2,7 +2,7 @@
 
 - **Kamilla Costa :** 5 commits
 - **Filipe Toyoshima:** 4 commits
-- **Pessoa X :** x commits
+- **Mateus Augusto :** 5 commits
 
 ## Pareamentos
 
@@ -53,3 +53,13 @@
 #### Link das issues em que ocorreu pareamento
 
 - [Espaçamento errado na porcentagem do thumb e interna da conversa](https://github.com/gces-empjuntos/ej-server/issues/16)
+
+--------------------------------------------------------------------------------------------------------
+
+### Mateus Augusto e Guilherme Aguiar
+
+**Quantidade de Commits por pareamento:** 0
+
+#### Link das issues em que ocorreu pareamento
+
+- [Adicionar destaque para a seção de conquistas da gamificação](https://github.com/gces-empjuntos/ej-server/issues/1)
