@@ -61,9 +61,9 @@
 
 ## Pull Requests Sprint 4
 
-**Quantidade de PR's aceitos no Fork do EJ:**
+**Quantidade de PR's aceitos no Fork do EJ:** 14
 
-**Quantidade de PR's aceitos no EJ Oficial:**
+**Quantidade de PR's aceitos no EJ Oficial:** 1
 
 ### Link para PR's da Sprint 4
 
