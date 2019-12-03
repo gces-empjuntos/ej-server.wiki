@@ -19,4 +19,4 @@
 
 **- Comunicação:**
 
-**- Organização da Equipe
+**- Organização da Equipe:**
