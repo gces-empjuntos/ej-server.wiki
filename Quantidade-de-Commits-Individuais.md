@@ -61,9 +61,9 @@
 ----------------------------------------------------------------------------------------------------------
 ## Lucas Hiroshi
 
-**Quantidade de commits individuais :28**
+**Quantidade de commits individuais :** 28
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 5
 
 ### Lista de Issues individuais:
 - [Criar guia de contribuição](https://github.com/gces-empjuntos/ej-server/issues/5)
