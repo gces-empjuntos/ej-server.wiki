@@ -79,11 +79,16 @@
 ----------------------------------------------------------------------------------------------------------
 ## Mateus Augusto
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 3
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 2
 
 ### Lista de Issues individuais:
+
+- [Aplicar de técnicas de clean code e SOLID](https://github.com/gces-empjuntos/ej-server/issues/53)
+- [I53 clean code](https://github.com/gces-empjuntos/ej-server/pull/57)
+
+
 
 ----------------------------------------------------------------------------------------------------------
 ## Davi Alves
