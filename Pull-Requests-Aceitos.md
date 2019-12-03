@@ -41,11 +41,21 @@
 
 ## Pull Requests Sprint 3
 
-**Quantidade de PR's aceitos no Fork do EJ:**
+**Quantidade de PR's aceitos no Fork do EJ:** 5
 
-**Quantidade de PR's aceitos no EJ Oficial:**
+**Quantidade de PR's aceitos no EJ Oficial:** 1
 
 ### Link para PR's da Sprint 3
+
+- [Contador de comentários sobrepõe botões da conversa](https://github.com/gces-empjuntos/ej-server/pull/30)
+
+- [Atualização de documentção e criação de Templates](https://github.com/gces-empjuntos/ej-server/pull/33)
+
+- [Troca de senha não redireciona pra account](https://github.com/gces-empjuntos/ej-server/pull/34)
+
+- [Ativar geolocalização para a informação de Cidade/UF no perfil](https://github.com/gces-empjuntos/ej-server/pull/35)
+
+- [Solucionando Bug na branch Devel](https://github.com/gces-empjuntos/ej-server/pull/55)
 
 -------------------------------------------------------------------------------------------------
 
