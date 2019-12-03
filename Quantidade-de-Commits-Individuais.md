@@ -25,10 +25,12 @@
 ## João Carlos
 
 **Quantidade de commits individuais :**
-
+4
 **Quantidade de issues individuais :**
-
+2
 ### Lista de Issues individuais:
+Aplicar técnicas de Clean Code no Arquivo roles/elements.py
+Aplicar técnicas de Clean Code no Arquivo rules.py/elements.py/utils.py e object_roles.py 
 
 ----------------------------------------------------------------------------------------------------------
 ## Guilherme Aguiar
