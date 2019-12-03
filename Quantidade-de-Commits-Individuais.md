@@ -12,7 +12,7 @@
 ----------------------------------------------------------------------------------------------------------
 ## Filipe Toyoshima
 
-**Quantidade de commits individuais :** 5
+**Quantidade de commits individuais :** 16
 
 **Quantidade de issues individuais :** 2
 
