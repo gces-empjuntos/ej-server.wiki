@@ -19,9 +19,11 @@
 
 ### Kamilla Costa e Guilherme Aguiar
 
-**Quantidade de commits por pareamento:**
+**Quantidade de commits por pareamento:** 1
 
 #### Link das issues em que ocorreu pareamento
+
+- [Refatorar FadeinForm acrescentando botão para cancelar criação de card de comentário](https://github.com/gces-empjuntos/ej-server/pull/17)
 
 --------------------------------------------------------------------------------------------------------
 
