@@ -2,21 +2,21 @@
 
 ### Frontend:
 
-**Linguagem:**
+**- Linguagem:**
 
-**Documentação do Código:**
+**- Documentação do Código:**
 
-**Comunicação:**
+**- Comunicação:**
 
-**Organização da Equipe:**
+**- Organização da Equipe:**
 
 
 ### Backend:
 
-**Linguagem:**
+**- Linguagem:**
 
-**Documentação do Código:**
+**- Documentação do Código:**
 
-**Comunicação:**
+**- Comunicação:**
 
-**Organização da Equipe
+**- Organização da Equipe
