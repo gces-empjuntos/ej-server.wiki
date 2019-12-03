@@ -1,4 +1,4 @@
-## Especificação da quantidade de commits de Pareamentos integrante:
+## Especificação da quantidade de commits de pareamentos por integrante:
 
 **Quantidade de commits por pareamento - Kamilla Costa :**
 
