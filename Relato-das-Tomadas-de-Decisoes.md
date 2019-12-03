@@ -15,6 +15,7 @@
 ### Relato de Tomadas de Decisões Sprint 3
 
 - A issue #23 foi resolvida na branch devel e só falta ser merjada na branch master. Devido a isso, foi criada uma nova issue #32 de trabalho.
+- A issue #22 já está resolvida na branch devel, e por isso ela foi marcada como inválida.
 
 -------------------------------------------------------------------------------------------------------
 
