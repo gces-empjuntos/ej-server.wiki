@@ -14,7 +14,9 @@
 
 
 ### Backend:
-**- Ambiente: **
+
+**- Ambiente:**
+
 - A recomendação de não utilização do docker trouxe diversos problemas para a equipe, dificultando a replica de erros, e problemas diferente entre os membros.
 
 **- Linguagem:**
