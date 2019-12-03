@@ -66,3 +66,31 @@
 **Quantidade de PR's aceitos no EJ Oficial:**
 
 ### Link para PR's da Sprint 4
+
+- [Aplicando clean code rules.py e object_roles.py](https://github.com/gces-empjuntos/ej-server/pull/46)
+
+- [Aplicando clean code rules.py/elements.py/utils.py e object_roles.py](https://github.com/gces-empjuntos/ej-server/pull/45)
+
+- [Aplicando Clean Code no Arquivo detail.jinja2](https://github.com/gces-empjuntos/ej-server/pull/47)
+
+- [Aplicando Clean code e SOLID no arquivo Comments.py](https://github.com/gces-empjuntos/ej-server/pull/48)
+
+- [refact rules.py](https://github.com/gces-empjuntos/ej-server/pull/49)
+
+- [Aplicando Clean code](https://github.com/gces-empjuntos/ej-server/pull/51)
+
+- [Issue#41](https://github.com/gces-empjuntos/ej-server/pull/52)
+
+- [Aplicando Clean code e SOLID no arquivo Dramatiq.py](https://github.com/gces-empjuntos/ej-server/pull/56)
+
+- [I53 clean code](https://github.com/gces-empjuntos/ej-server/pull/57)
+
+- [I54 Clean Code e SOLID](https://github.com/gces-empjuntos/ej-server/pull/62)
+
+- [method composition on post method](https://github.com/gces-empjuntos/ej-server/pull/63)
+
+- [I58 clencode and solid things](https://github.com/gces-empjuntos/ej-server/pull/64)
+
+- [I59 aplication clean code and solid](https://github.com/gces-empjuntos/ej-server/pull/65)
+
+- [I61 Aplicando Clean Code e Solid](https://github.com/gces-empjuntos/ej-server/pull/66)
