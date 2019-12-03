@@ -12,6 +12,8 @@
 
 **- Comunicação:**
 
+- As issues desatualizadas no repositório oficial dificultaram a realização da seleção de issues de trabalho mapeadas para o fork do EJ 
+
 - Nem todas as issues do repositório oficial estavam bem estruturadas
 
 
