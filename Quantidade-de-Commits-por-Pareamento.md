@@ -1,8 +1,8 @@
 ## Especificação da quantidade de commits de pareamentos por integrante:
 
-**Quantidade de commits por pareamento - Kamilla Costa :**
+- Kamilla Costa :**
 
-**Quantidade de commits por pareamento - Pessoa X :**
+- Pessoa X :**
 
 ## Pareamentos
 -------------------------------------------------------------------------------------------------------
