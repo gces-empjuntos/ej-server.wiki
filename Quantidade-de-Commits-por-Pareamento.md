@@ -1,6 +1,6 @@
 ## Especificação da quantidade de commits de pareamentos por integrante:
 
-- Kamilla Costa :**
+- Kamilla Costa :** 5
 
 - Pessoa X :**
 
@@ -29,9 +29,10 @@
 
 ### Kamilla Costa e Mateus Augusto
 
-**Quantidade de commits por pareamento:**
+**Quantidade de commits por pareamento:** 3
 
 #### Link das issues em que ocorreu pareamento
 
+- [Criar código de conduta, refatorar comandos do ReadMe e criação de templates](https://github.com/gces-empjuntos/ej-server/issues/32)
 
 --------------------------------------------------------------------------------------------------------
