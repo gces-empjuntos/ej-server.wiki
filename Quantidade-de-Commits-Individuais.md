@@ -33,11 +33,12 @@
 ----------------------------------------------------------------------------------------------------------
 ## Guilherme Aguiar
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 6
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 1
 
 ### Lista de Issues individuais:
+- [Aplicar técnicas de Clean Code no Arquivo dramatiq.py](https://github.com/gces-empjuntos/ej-server/issues/42)
 
 ----------------------------------------------------------------------------------------------------------
 ## Carlos Aragon
