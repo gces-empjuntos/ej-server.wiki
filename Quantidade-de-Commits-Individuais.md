@@ -61,11 +61,16 @@
 ----------------------------------------------------------------------------------------------------------
 ## Lucas Hiroshi
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :28**
 
 **Quantidade de issues individuais :**
 
 ### Lista de Issues individuais:
+- [Criar guia de contribuição](https://github.com/gces-empjuntos/ej-server/issues/5)
+- [Configurar o SonarQub](https://github.com/gces-empjuntos/ej-server/issues/11)
+- [Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
+- [Ativar geolocalização para a informação de Cidade/UF no perfil](https://github.com/gces-empjuntos/ej-server/issues/21)
+- [Aplicar técnicas de Clean Code no diretório Setings](https://github.com/gces-empjuntos/ej-server/issues/61)
 
 ----------------------------------------------------------------------------------------------------------
 ## Thiago Ferreira
