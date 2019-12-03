@@ -3,7 +3,9 @@
 ### Frontend:
 
 **- Linguagem:**
-- Dificuldade de aprendizado com relação ao mecanismo de modelo web - Jinja
+- Dificuldade de aprendizado com relação ao mecanismo de modelo web - Jinja2
+
+- O css deve ser compilado para funcionar no projeto a equipe demorou um pouco para entender o motivo das mudanças não terem efeito.
 
 **- Documentação do Código:**
 - Sem documentação para as bibliotecas utilizadas
@@ -31,7 +33,10 @@
 **- Linguagem:**
 
 **- Documentação do Código:**
+- Não existia uma documentação para a arquitetura do projeto.
 
+- O projeto usa bibliotecas próprias dificultando a manutenção e a resolução de bugs (sem stackoverflow).
+ 
 **- Comunicação:**
 
 **- Organização da Equipe:**
