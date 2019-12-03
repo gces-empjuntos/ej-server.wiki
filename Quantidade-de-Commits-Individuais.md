@@ -53,11 +53,12 @@
 ----------------------------------------------------------------------------------------------------------
 ## Diego
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 4
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 1
 
 ### Lista de Issues individuais:
+- [Aplicar Técnicas de Clean Code e SOLID em Arquivos da ej_conversations](https://github.com/gces-empjuntos/ej-server/issues/54)
 
 ----------------------------------------------------------------------------------------------------------
 ## Lucas Hiroshi
