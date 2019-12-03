@@ -1,10 +1,10 @@
-## Pareamentos
+## Especificação da quantidade de commits de Pareamentos integrante:
 
 **Quantidade de commits por pareamento - Kamilla Costa :**
 
 **Quantidade de commits por pareamento - Pessoa X :**
 
-## Especificação dos Pareamentos:
+## Pareamentos
 -------------------------------------------------------------------------------------------------------
 
 ### Kamilla Costa e Filipe Toyoshima
