@@ -1,4 +1,4 @@
-## Quantidade de Total de Issues executadas:28
+## Quantidade de Total de Issues executadas: 28
 
 **Quantidade de Issues Executadas na Sprint 1:** 4/7
 
