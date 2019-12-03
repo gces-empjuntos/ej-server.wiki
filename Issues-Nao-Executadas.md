@@ -11,3 +11,5 @@
 - [Caixa de novo comentário não preserva paleta](https://github.com/gces-empjuntos/ej-server/issues/25)
 
 - [Usuário criador da conversa ou superadmin django não consegue acessar os reports ](https://github.com/gces-empjuntos/ej-server/issues/22)
+
+- [Refatoração do arquivo ej_profiles/models.py](https://github.com/gces-empjuntos/ej-server/issues/58)
