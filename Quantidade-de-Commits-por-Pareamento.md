@@ -3,6 +3,7 @@
 - **Kamilla Costa :** 5 commits
 - **Filipe Toyoshima:** 4 commits
 - **Mateus Augusto :** 5 commits
+- **Guilherme Aguiar :** 2 commits
 
 ## Pareamentos
 
