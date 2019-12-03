@@ -18,7 +18,7 @@ A sprint teve início no dia 05/10 no qual o cada integrante escolheu um tópico
 
 [#36 - Aplicar técnicas de Clean Code no arquivo detail.jinja2](https://github.com/gces-empjuntos/ej-server/issues/36)
 
-[#37 - Aplicar técnicas de Clean Code no arquivo comment.py](https://github.com/gces-empjuntos/ej-server/issues/37)
+[#37 - Aplicar técnicas de Clean Code e SOLID no arquivo comment.py](https://github.com/gces-empjuntos/ej-server/issues/37)
 
 [#38 - Aplicar técnicas de Clean Code no Arquivo roles/elements.py](https://github.com/gces-empjuntos/ej-server/issues/38)
 
