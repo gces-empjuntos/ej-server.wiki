@@ -30,7 +30,10 @@
 
 - A recomendação de não utilização do docker trouxe diversos problemas para a equipe, dificultando a replica de erros, e problemas diferente entre os membros.
 
+- A documentação no README faltava comentar alguns aspectos referentes a diferentes distros
+
 **- Linguagem:**
+- O projeto utiliza python com o django como framework porém ele também utiliza uma serie de bibliotecas  dificultando a manutenção
 
 **- Documentação do Código:**
 - Não existia uma documentação para a arquitetura do projeto.
