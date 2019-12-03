@@ -1,6 +1,10 @@
-**Total de PR's aceitos no Fork do EJ :**
+**Total de PR's aceitos no Fork do EJ :** 28
 
-**Total de PR's aceitos no EJ Oficial :**
+**Total de PR's no EJ Oficial :** 2
+
+**Link de PR's para o EJ Oficial**
+
+- [Pull Request 1](https://github.com/ejplatform/ej-server/pull/752)
 
 ## Pull Requests Sprint 1
 
