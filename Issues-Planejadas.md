@@ -1,6 +1,6 @@
 ## Planejamento de issues por sprint
 
-**Total de Issues Planejadas:** 35 Issues
+**Total de Issues Planejadas:** 34 Issues
 
 **Média de Issues por Sprint:** 8 Issues
 
