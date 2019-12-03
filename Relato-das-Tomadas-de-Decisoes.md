@@ -2,7 +2,7 @@
 
 - Foi adicionado à sprint uma issue referente a implementação do (CodeClimate ou Sonar). Tarefa pontuada com 5 pontos.
 
-- Foi adicionado uma issue (#7) de frontend para sobrepor a trabalho da issue #3, devido a necessidade de revisão da especificação de suas tarefas.
+- Foi adicionado uma issue #7 de frontend para sobrepor a trabalho da issue #3, devido a necessidade de revisão da especificação de suas tarefas.
 
 -------------------------------------------------------------------------------------------------------
 
