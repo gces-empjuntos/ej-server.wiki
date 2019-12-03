@@ -1,6 +1,6 @@
-**Quantidade de Issues Não Executadas:**
+**Quantidade de Issues Não Executadas:** 6/35
 
-### Issues Não Executadas
+### Issues Não Executadas 
 
 - [Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
 
