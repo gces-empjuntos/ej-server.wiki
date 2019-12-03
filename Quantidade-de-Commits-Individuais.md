@@ -75,11 +75,12 @@
 ----------------------------------------------------------------------------------------------------------
 ## Thiago Ferreira
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 4
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 1
 
 ### Lista de Issues individuais:
+![Aplicar técnicas de Clean Code ej_notification/signal.py](https://github.com/gces-empjuntos/ej-server/issues/41)
 
 ----------------------------------------------------------------------------------------------------------
 ## Mateus Augusto
