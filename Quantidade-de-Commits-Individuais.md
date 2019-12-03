@@ -2,10 +2,13 @@
 
 **Quantidade de commits individuais :**
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 3
 
 ### Lista de Issues individuais:
 
+- [Aplicar Melhorias no ReadMe](https://github.com/gces-empjuntos/ej-server/issues/6)
+- [Aplicar Técnicas de Clean Code e Solid no arquivo comments.py](https://github.com/gces-empjuntos/ej-server/issues/37)
+- [Aplicar técnicas de Clean Code no arquivo detail.jinja2](https://github.com/gces-empjuntos/ej-server/pull/47)
 ----------------------------------------------------------------------------------------------------------
 ## Filipe Toyoshima
 
