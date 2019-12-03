@@ -5,6 +5,7 @@
 - **Mateus Augusto :** 5 commits
 - **Guilherme Aguiar :** 2 commits
 - **João Carlos:** 1 commit
+- **Matheus Filipe:** 5 commits
 
 ## Pareamentos
 
