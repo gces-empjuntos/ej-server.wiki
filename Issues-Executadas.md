@@ -1,4 +1,6 @@
-**Quantidade de Issues Executadas na Sprint 1:** x/x
+## Quantidade de Total de Issues executadas:28
+
+**Quantidade de Issues Executadas na Sprint 1:** 4/7
 
 ### Issues Executadas na Sprint 1
 
@@ -16,7 +18,7 @@
 
 
 ------------------------------------------------------------------------------------------------
-**Quantidade de Issues Executadas na Sprint 2:** x/x
+**Quantidade de Issues Executadas na Sprint 2:** 5/5
 ### Issues Executadas na Sprint 2
 
 #### Frontend
@@ -34,7 +36,7 @@
 [#4 - Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
 
 ------------------------------------------------------------------------------------------------
-**Quantidade de Issues Executadas na Sprint 3:** x/x
+**Quantidade de Issues Executadas na Sprint 3:** 5/8
 ### Issues Executadas na Sprint 3
 
 [#28 - Contador de comentários sobrepõe botões da conversa ](https://github.com/gces-empjuntos/ej-server/issues/28)
@@ -52,7 +54,7 @@
 [#21 - Ativar geolocalização para a informação de Cidade/UF no perfil](https://github.com/gces-empjuntos/ej-server/issues/21)
 
 ------------------------------------------------------------------
-**Quantidade de Issues Executadas na Sprint 4:** x/x
+**Quantidade de Issues Executadas na Sprint 4:** 14/15
 ### Issues Executadas na Sprint 4
 
 [#36 - Aplicar técnicas de Clean Code no arquivo detail.jinja2](https://github.com/gces-empjuntos/ej-server/issues/36)
