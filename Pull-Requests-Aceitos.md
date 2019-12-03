@@ -27,6 +27,14 @@
 
 ### Link para PR's da Sprint 2
 
+- [Refatorando FadeinForm para acrescentar botão de cancelar card de comentário](https://github.com/gces-empjuntos/ej-server/pull/17)
+
+- [Gerando documentação de código de forma automatizada](https://github.com/gces-empjuntos/ej-server/pull/18)
+
+- [Espaçamento errado na porcentagem do thumb e interna da conversa](https://github.com/gces-empjuntos/ej-server/pull/26)
+
+- [Customização da página do EJ](https://github.com/gces-empjuntos/ej-server/pull/19)
+
 -------------------------------------------------------------------------------------------------
 
 ## Pull Requests Sprint 3
