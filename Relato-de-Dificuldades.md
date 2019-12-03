@@ -43,3 +43,4 @@
 **- Comunicação:**
 
 **- Organização da Equipe:**
+- Alguns membros não estiveram presentes em todas as sprints.
