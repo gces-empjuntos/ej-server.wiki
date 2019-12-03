@@ -3,14 +3,21 @@
 ### Frontend:
 
 **- Linguagem:**
+- Dificuldade de aprendizado com relação ao mecanismo de modelo web - Jinja
 
 **- Documentação do Código:**
+- Sem documentação para as bibliotecas utilizadas
+
+- Sem documentação da arquitetura do EJ
 
 **- Comunicação:**
 
-- As issues desatualizadas no repositorio oficial dificultaram a realização da seleção de issues de trabalho mapeadas para o fork do EJ 
+- Nem todas as issues do repositório oficial estavam bem estruturadas
+
 
 **- Organização da Equipe:**
+
+- Nem todos os membros revisam PR, de forma a possibilitar um atraso na aceitação dos mesmos
 
 
 ### Backend:
