@@ -4,7 +4,9 @@
 
 **Link de PR's para o EJ Oficial**
 
-- [Pull Request 1](https://github.com/ejplatform/ej-server/pull/752)
+- [Pull Request Sprint 1 e 2](https://github.com/ejplatform/ej-server/pull/752)
+
+- [Pull Request Sprint 3 e 4](https://github.com/ejplatform/ej-server/pull/754)
 
 ## Pull Requests Sprint 1
 
