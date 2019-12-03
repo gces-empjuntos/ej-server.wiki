@@ -12,11 +12,14 @@
 ----------------------------------------------------------------------------------------------------------
 ## Filipe Toyoshima
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais :** 5
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais :** 2
 
 ### Lista de Issues individuais:
+
+- [Refatoração do Arquivo ej_clusters/routes.py](https://github.com/gces-empjuntos/ej-server/issues/60)
+- [Refatoração do arquivo ej_profiles/models.py](https://github.com/gces-empjuntos/ej-server/issues/58)
 
 ----------------------------------------------------------------------------------------------------------
 ## João Carlos
