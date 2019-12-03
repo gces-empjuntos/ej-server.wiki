@@ -92,12 +92,15 @@
 ----------------------------------------------------------------------------------------------------------
 ## Davi Alves
 
-**Quantidade de commits individuais :**
+**Quantidade de commits individuais : 14**
 
-**Quantidade de issues individuais :**
+**Quantidade de issues individuais : 3**
 
 ### Lista de Issues individuais:
 
+-[Gerar a documentação do código (gerada automaticamente)](https://github.com/gces-empjuntos/ej-server/issues/15)
+- [Caixa de novo comentário não preserva paleta](https://github.com/gces-empjuntos/ej-server/issues/25)
+- [Aplicar técnicas de Clean Code](https://github.com/gces-empjuntos/ej-server/issues/50)
 ----------------------------------------------------------------------------------------------------------
 ## Mateus
 
