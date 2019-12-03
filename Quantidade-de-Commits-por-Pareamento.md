@@ -1,11 +1,10 @@
 ## Especificação da quantidade de commits de pareamentos por integrante:
 
 - **Kamilla Costa :** 5 commits
-
+- **Filipe Toyoshima:** 4 commits
 - **Pessoa X :** x commits
 
 ## Pareamentos
--------------------------------------------------------------------------------------------------------
 
 ### Kamilla Costa e Filipe Toyoshima
 
@@ -36,3 +35,21 @@
 - [Criar código de conduta, refatorar comandos do ReadMe e criação de templates](https://github.com/gces-empjuntos/ej-server/issues/32)
 
 --------------------------------------------------------------------------------------------------------
+
+### Filipe Toyoshima e Guilherme Aguiar
+
+**Quantidade de Commits por pareamento:** 1
+
+#### Link das issues em que ocorreu pareamento
+
+- [Comentário extenso sobrepõe o botão de novo comentário](https://github.com/gces-empjuntos/ej-server/issues/23)
+
+--------------------------------------------------------------------------------------------------------
+
+### Filipe Toyoshima e Mateus Augusto
+
+**Quantidade de Commits por pareamento:** 2
+
+#### Link das issues em que ocorreu pareamento
+
+- [Espaçamento errado na porcentagem do thumb e interna da conversa](https://github.com/gces-empjuntos/ej-server/issues/16)
