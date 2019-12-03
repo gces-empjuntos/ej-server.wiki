@@ -24,10 +24,10 @@
 ----------------------------------------------------------------------------------------------------------
 ## João Carlos
 
-**Quantidade de commits individuais :**
-4
-**Quantidade de issues individuais :**
-2
+**Quantidade de commits individuais :** 4
+
+**Quantidade de issues individuais :** 2
+
 ### Lista de Issues individuais:
 - [Aplicar técnicas de Clean Code no Arquivo roles/elements.py](https://github.com/gces-empjuntos/ej-server/issues/38)
 - [Aplicar técnicas de Clean Code no Arquivo rules.py/elements.py/utils.py e object_roles.py](https://github.com/gces-empjuntos/ej-server/issues/43)
