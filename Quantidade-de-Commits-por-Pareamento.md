@@ -63,3 +63,14 @@
 #### Link das issues em que ocorreu pareamento
 
 - [Adicionar destaque para a seção de conquistas da gamificação](https://github.com/gces-empjuntos/ej-server/issues/1)
+
+
+--------------------------------------------------------------------------------------------------------
+
+### Hiroshi e Diego
+
+**Quantidade de Commits por pareamento:** 2
+
+#### Link das issues em que ocorreu pareamento
+
+- [Permitir customizar a página inicial do EJ ](https://github.com/gces-empjuntos/ej-server/issues/2)
