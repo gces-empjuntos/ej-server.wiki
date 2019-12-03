@@ -1,4 +1,4 @@
-**Quantidade de Issues Não Executadas:** 6/35
+**Quantidade de Issues Não Executadas:** 6/34
 
 ### Issues Não Executadas 
 
