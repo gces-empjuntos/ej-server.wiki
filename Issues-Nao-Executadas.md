@@ -1,21 +1,9 @@
-**Quantidade de Issues Não Executadas na Sprint 1:** x/x
+**Quantidade de Issues Não Executadas:**
 
-### Issues Não Executadas na Sprint 1
+### Issues Não Executadas
 
-------------------------------------------------------------------------------------------------
+- [Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/issues/4)
 
-**Quantidade de Issues Não Executadas na Sprint 2:** x/x
+- [Simbolos estranhos no final dos títulos no conteúdo da documentação](https://github.com/gces-empjuntos/ej-server/issues/27)
 
-### Issues Não Executadas na Sprint 2
-
-------------------------------------------------------------------------------------------------
-
-**Quantidade de Issues Não Executadas na Sprint 3:** x/x
-
-### Issues Não Executadas na Sprint 3
-
-------------------------------------------------------------------------------------------------
-
-**Quantidade de Issues Não Executadas na Sprint 4:** x/x
-
-### Issues Não Executadas na Sprint 4
+- [Caixa de novo comentário não preserva paleta](https://github.com/gces-empjuntos/ej-server/issues/25)
