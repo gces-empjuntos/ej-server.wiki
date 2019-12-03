@@ -98,7 +98,7 @@
 
 ### Lista de Issues individuais:
 
--[Gerar a documentação do código (gerada automaticamente)](https://github.com/gces-empjuntos/ej-server/issues/15)
+- [Gerar a documentação do código (gerada automaticamente)](https://github.com/gces-empjuntos/ej-server/issues/15)
 - [Caixa de novo comentário não preserva paleta](https://github.com/gces-empjuntos/ej-server/issues/25)
 - [Aplicar técnicas de Clean Code](https://github.com/gces-empjuntos/ej-server/issues/50)
 ----------------------------------------------------------------------------------------------------------
