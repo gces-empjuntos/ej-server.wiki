@@ -73,13 +73,12 @@
 **Quantidade de Commits por pareamento:** 2
 
 #### Link das issues em que ocorreu pareamento
-
+- [Permitir customizar a página inicial do EJ ](https://github.com/gces-empjuntos/ej-server/issues/2)
 --------------------------------------------------------------------------------------------------------
 ### Thiago, João Carlos e Matheus Felipe
 
 **Quantidade de Commits por pareamento:** 0
 
-### Link das issues em que ocorreu pareamento
-![Simbolos estranhos no final dos títulos no conteúdo da documentação](https://github.com/gces-empjuntos/ej-server/issues/27)
+#### Link das issues em que ocorreu pareamento
+* [Simbolos estranhos no final dos títulos no conteúdo da documentação](https://github.com/gces-empjuntos/ej-server/issues/27)
 
-- [Permitir customizar a página inicial do EJ ](https://github.com/gces-empjuntos/ej-server/issues/2)
