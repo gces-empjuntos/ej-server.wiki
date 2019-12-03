@@ -1,6 +1,6 @@
-### Dificuldades encontradas durante contribuição para o Empurrando Juntos.
+## Dificuldades encontradas durante contribuição para o Empurrando Juntos.
 
-#### Frontend:
+### Frontend:
 
 **Linguagem:**
 
@@ -11,7 +11,7 @@
 **Organização da Equipe:**
 
 
-#### Backend:
+### Backend:
 
 **Linguagem:**
 
