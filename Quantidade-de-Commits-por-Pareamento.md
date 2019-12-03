@@ -81,4 +81,12 @@
 
 #### Link das issues em que ocorreu pareamento
 * [Simbolos estranhos no final dos títulos no conteúdo da documentação](https://github.com/gces-empjuntos/ej-server/issues/27)
+--------------------------------------------------------------------------------------------------------
+### Carlos Aragon e Diego
 
+**Quantidade de Commits por pareamento:** 1
+
+#### Link das issues em que ocorreu pareamento
+* [Usuário criador da conversa ou superadmin django não consegue acessar os reports ](https://github.com/gces-empjuntos/ej-server/issues/22)
+
+* [Troca de senha não redireciona pra account](https://github.com/gces-empjuntos/ej-server/issues/24)
