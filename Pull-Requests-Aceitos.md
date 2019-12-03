@@ -21,9 +21,9 @@
 
 ## Pull Requests Sprint 2
 
-**Quantidade de PR's aceitos no Fork do EJ:**
+**Quantidade de PR's aceitos no Fork do EJ:** 5
 
-**Quantidade de PR's aceitos no EJ Oficial:**
+**Quantidade de PR's aceitos no EJ Oficial:** 0
 
 ### Link para PR's da Sprint 2
 
@@ -34,6 +34,8 @@
 - [Espaçamento errado na porcentagem do thumb e interna da conversa](https://github.com/gces-empjuntos/ej-server/pull/26)
 
 - [Customização da página do EJ](https://github.com/gces-empjuntos/ej-server/pull/19)
+
+- [Permitir customização dos campos do perfil via django admin](https://github.com/gces-empjuntos/ej-server/pull/20)
 
 -------------------------------------------------------------------------------------------------
 
