@@ -9,9 +9,11 @@
 
 ### Kamilla Costa e Filipe Toyoshima
 
-**Quantidade de commits por pareamento:**
+**Quantidade de commits por pareamento:** 1
 
 #### Link das issues em que ocorreu pareamento
+
+- [Aplicar FadeinForm no card de comentário](https://github.com/gces-empjuntos/ej-server/issues/7)
 
 --------------------------------------------------------------------------------------------------------
 
